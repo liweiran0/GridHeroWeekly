@@ -22,5 +22,8 @@ reports/YYYY-Www-summary.md     short run summary, when one was archived
 | 2026 week 48 | [reports/2026-W48.html](reports/2026-W48.html) | level 100, score 312; 300/300 candidates solved, lowest reward submitted each round |
 | 2026 week 49 | [reports/2026-W49.html](reports/2026-W49.html) | 100 levels, all 300 official puzzles solved offline with step playback |
 | 2026 week 50 | [reports/2026-W50.html](reports/2026-W50.html) | 100 levels, all 300 official puzzles uniquely verified; offline playback |
+| 2026 week 51 | [reports/2026-W51.html](reports/2026-W51.html) | 100 levels, 300 official puzzles uniquely verified; offline playback |
 
 Run notes for week 46: [reports/2026-W46-summary.md](reports/2026-W46-summary.md).
+
+Run notes for week 51: [reports/2026-W51-summary.md](reports/2026-W51-summary.md).
