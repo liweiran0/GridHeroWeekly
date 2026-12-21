@@ -9,6 +9,7 @@ Each report is a self-contained HTML file. Download it and open it in a browser;
 ```
 reports/YYYY-Www.html           current weekly report (standalone HTML)
 reports/YYYY-Www-summary.md     short run summary, when one was archived
+reports/YYYY-Www-mobile-answers.html     static offline answers, when available
 ```
 
 `YYYY` is the contest year and `ww` is the contest week number, zero-padded to two digits. Week 46 of 2026 is `2026-W46`, matching the site ledger `year2026/week46`.
@@ -23,7 +24,10 @@ reports/YYYY-Www-summary.md     short run summary, when one was archived
 | 2026 week 49 | [reports/2026-W49.html](reports/2026-W49.html) | 100 levels, all 300 official puzzles solved offline with step playback |
 | 2026 week 50 | [reports/2026-W50.html](reports/2026-W50.html) | 100 levels, all 300 official puzzles uniquely verified; offline playback |
 | 2026 week 51 | [reports/2026-W51.html](reports/2026-W51.html) | 100 levels, 300 official puzzles uniquely verified; offline playback |
+| 2026 week 52 | [Desktop report](reports/2026-W52.html) · [Mobile answers](reports/2026-W52-mobile-answers.html) | 100 levels, 300 verified unique solutions and complete replays; no account activity |
 
 Run notes for week 46: [reports/2026-W46-summary.md](reports/2026-W46-summary.md).
 
 Run notes for week 51: [reports/2026-W51-summary.md](reports/2026-W51-summary.md).
+
+Run notes for week 52: [reports/2026-W52-summary.md](reports/2026-W52-summary.md).
