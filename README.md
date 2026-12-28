@@ -25,9 +25,12 @@ reports/YYYY-Www-mobile-answers.html     static offline answers, when available
 | 2026 week 50 | [reports/2026-W50.html](reports/2026-W50.html) | 100 levels, all 300 official puzzles uniquely verified; offline playback |
 | 2026 week 51 | [reports/2026-W51.html](reports/2026-W51.html) | 100 levels, 300 official puzzles uniquely verified; offline playback |
 | 2026 week 52 | [Desktop report](reports/2026-W52.html) · [Mobile answers](reports/2026-W52-mobile-answers.html) | 100 levels, 300 verified unique solutions and complete replays; no account activity |
+| 2026 week 53 | [Desktop report](reports/2026-W53.html) · [Mobile answers](reports/2026-W53-mobile-answers.html) | 100 levels, 300 verified unique solutions and complete replays; remaining proof-detail gaps disclosed |
 
 Run notes for week 46: [reports/2026-W46-summary.md](reports/2026-W46-summary.md).
 
 Run notes for week 51: [reports/2026-W51-summary.md](reports/2026-W51-summary.md).
 
 Run notes for week 52: [reports/2026-W52-summary.md](reports/2026-W52-summary.md).
+
+Run notes for week 53: [reports/2026-W53-summary.md](reports/2026-W53-summary.md).
